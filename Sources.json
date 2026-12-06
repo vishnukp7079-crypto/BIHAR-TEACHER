@@ -1,0 +1,48 @@
+{
+  "interval_hours": 2,
+  "sources": [
+    {"id": "bpsc", "name": "BPSC (बिहार लोक सेवा आयोग)", "url": "https://bpsc.bihar.gov.in/", "region": "bihar", "mode": "teach", "topics": ["bpsc_tre"], "topics_fallback": true},
+    {"id": "bpsc_old", "name": "BPSC (पुराना पता)", "url": "https://bpsc.bih.nic.in/", "region": "bihar", "mode": "teach", "topics": ["bpsc_tre"], "topics_fallback": true},
+    {"id": "bpsc_online", "name": "BPSC ऑनलाइन आवेदन पोर्टल", "url": "https://onlinebpsc.bihar.gov.in/", "region": "bihar", "mode": "teach", "topics": ["bpsc_tre"], "topics_fallback": true},
+    {"id": "edu_dept", "name": "शिक्षा विभाग, बिहार", "url": "https://education.bihar.gov.in/", "region": "bihar", "mode": "teach", "topics": ["bpsc_tre"], "topics_fallback": true},
+    {"id": "edu_dept_state", "name": "शिक्षा विभाग (state.bihar.gov.in)", "url": "https://state.bihar.gov.in/educationbihar/", "region": "bihar", "mode": "teach", "topics": ["bpsc_tre"], "topics_fallback": true},
+
+    {"id": "bseb_deled", "name": "BSEB D.El.Ed पोर्टल", "url": "https://bsebdeled.com/", "region": "bihar", "mode": "all", "topics": ["deled"]},
+    {"id": "bseb_deled_reg", "name": "BSEB D.El.Ed पंजीकरण", "url": "https://deledregistration.cbrt.co.in/", "region": "bihar", "mode": "all", "topics": ["deled"]},
+    {"id": "bseb_secondary", "name": "BSEB माध्यमिक पोर्टल", "url": "https://secondary.biharboardonline.com/", "region": "bihar", "mode": "edu", "topics": []},
+    {"id": "bseb_main", "name": "BSEB (बिहार विद्यालय परीक्षा समिति)", "url": "https://biharboardonline.com/", "region": "bihar", "mode": "edu", "topics": []},
+
+    {"id": "stet_org", "name": "बिहार STET पोर्टल", "url": "https://bsebstet.org/", "region": "bihar", "mode": "all", "topics": ["stet"]},
+    {"id": "stet_reg", "name": "बिहार STET पंजीकरण", "url": "https://stetregistration.cbrt.co.in/", "region": "bihar", "mode": "all", "topics": ["stet"]},
+
+    {"id": "bed_cet", "name": "बिहार B.Ed CET पोर्टल", "url": "https://biharcetbed-brabu.in/", "region": "bihar", "mode": "all", "topics": ["bed"]},
+
+    {"id": "brabu", "name": "BRABU मुज़फ़्फ़रपुर", "url": "https://brabu.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "patna_univ", "name": "पटना विश्वविद्यालय", "url": "https://patnauniversity.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "magadh_univ", "name": "मगध विश्वविद्यालय", "url": "https://magadhuniversity.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "lnmu", "name": "ललित नारायण मिथिला विश्वविद्यालय", "url": "https://lnmu.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "tmbu", "name": "तिलका माँझी भागलपुर विश्वविद्यालय", "url": "https://tmbuniv.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "bnmu", "name": "बी.एन. मंडल विश्वविद्यालय", "url": "https://bnmu.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "vksu", "name": "वीर कुँवर सिंह विश्वविद्यालय", "url": "https://vksu.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "jpu", "name": "जयप्रकाश विश्वविद्यालय", "url": "https://jpv.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "ppu", "name": "पाटलिपुत्र विश्वविद्यालय", "url": "https://ppup.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "purnea_univ", "name": "पूर्णिया विश्वविद्यालय", "url": "https://purneauniversity.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+    {"id": "nou", "name": "नालंदा खुला विश्वविद्यालय", "url": "https://nou.ac.in/", "region": "bihar", "mode": "edu", "topics": ["university"]},
+
+    {"id": "ctet", "name": "CTET (CBSE)", "url": "https://ctet.nic.in/", "region": "national", "mode": "all", "topics": ["ctet"]},
+    {"id": "ugcnet", "name": "UGC NET (NTA)", "url": "https://ugcnet.nta.ac.in/", "region": "national", "mode": "all", "topics": ["net"]},
+    {"id": "ncte", "name": "NCTE (राष्ट्रीय शिक्षक शिक्षा परिषद)", "url": "https://ncte.gov.in/", "region": "national", "mode": "edu", "topics": []},
+    {"id": "kvs", "name": "केंद्रीय विद्यालय संगठन (KVS)", "url": "https://kvsangathan.nic.in/", "region": "national", "mode": "teach", "topics": ["other_jobs"]},
+    {"id": "nvs", "name": "नवोदय विद्यालय समिति (NVS)", "url": "https://navodaya.gov.in/", "region": "national", "mode": "teach", "topics": ["other_jobs"]},
+
+    {"id": "up_essc", "name": "उत्तर प्रदेश शिक्षा सेवा चयन आयोग", "state": "उत्तर प्रदेश", "url": "https://upessc.up.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "up_deled", "name": "उत्तर प्रदेश D.El.Ed / UPTET", "state": "उत्तर प्रदेश", "url": "https://updeled.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "haryana_bseh", "name": "हरियाणा बोर्ड (HTET)", "state": "हरियाणा", "url": "https://bseh.org.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "raj_rssb", "name": "राजस्थान कर्मचारी चयन बोर्ड", "state": "राजस्थान", "url": "https://rssb.rajasthan.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "raj_reet", "name": "राजस्थान माध्यमिक शिक्षा बोर्ड (REET)", "state": "राजस्थान", "url": "https://rajeduboard.rajasthan.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "mp_esb", "name": "मध्य प्रदेश कर्मचारी चयन मंडल", "state": "मध्य प्रदेश", "url": "https://esb.mp.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "jssc", "name": "झारखंड कर्मचारी चयन आयोग", "state": "झारखंड", "url": "https://www.jssc.nic.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "wbssc", "name": "पश्चिम बंगाल स्कूल सर्विस कमीशन", "state": "पश्चिम बंगाल", "url": "https://www.wbssc.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]},
+    {"id": "dsssb", "name": "दिल्ली अधीनस्थ सेवा चयन बोर्ड", "state": "दिल्ली", "url": "https://dsssb.delhi.gov.in/", "region": "other", "mode": "teach", "topics": ["other_state"]}
+  ]
+}
