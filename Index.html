@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>शिक्षक भर्ती अपडेट – बिहार</title>
+<meta name="description" content="बिहार में B.Ed, D.El.Ed, CTET, STET, BPSC शिक्षक भर्ती और कॉलेज की ताज़ा सूचनाएँ एक जगह।">
+<meta name="theme-color" content="#0b1030">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg1:#0a0f2c;--bg2:#24104a;
+  --glass:rgba(255,255,255,.08);--glass2:rgba(255,255,255,.05);--glass-b:rgba(255,255,255,.2);
+  --txt:#eef1ff;--mut:#aeb6dc;--acc:#8aa4ff;--acc2:#c58bff;
+  --ok:#34d399;--warn:#fbbf24;--bad:#fb7185;--new:#22d3ee;
+  --shadow:0 10px 36px rgba(0,0,0,.32);
+}
+:root[data-theme="light"]{
+  --bg1:#e6edff;--bg2:#f4e8ff;
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.45);--glass-b:rgba(255,255,255,.9);
+  --txt:#12163a;--mut:#4d5683;--acc:#3a56d4;--acc2:#8b3fd1;
+  --ok:#0f9d6b;--warn:#b7791f;--bad:#d6364f;--new:#0891b2;
+  --shadow:0 10px 30px rgba(60,70,140,.18);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--txt);background:var(--bg1);
+  font-family:"Hind","Noto Sans Devanagari","Mukta",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(135deg,var(--bg1),var(--bg2))}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:float 24s ease-in-out infinite alternate}
+.b1{width:46vmax;height:46vmax;background:#4f6bff;top:-14vmax;left:-12vmax}
+.b2{width:40vmax;height:40vmax;background:#c026d3;bottom:-16vmax;right:-10vmax;animation-delay:-9s}
+.b3{width:30vmax;height:30vmax;background:#06b6d4;top:38%;left:42%;opacity:.3;animation-delay:-15s}
+:root[data-theme="light"] .blob{opacity:.32}
+@keyframes float{to{transform:translate(6vmax,4vmax) scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}*{scroll-behavior:auto!important}}
+
+.wrap{max-width:980px;margin:0 auto;padding:14px 14px 70px}
+.glass{background:var(--glass);border:1px solid var(--glass-b);border-radius:22px;
+  -webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);
+  box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.22)}
+.card{padding:16px;margin-bottom:14px}
+h1{font-size:1.45rem;margin:0;line-height:1.25}
+h2{font-size:1.1rem;margin:0 0 8px}
+.sub{color:var(--mut);font-size:.9rem;margin:2px 0 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sp{flex:1}
+
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.btn{appearance:none;border:1px solid var(--glass-b);background:var(--glass2);color:var(--txt);
+  padding:8px 13px;border-radius:14px;font:inherit;font-size:.9rem;cursor:pointer;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s,background .15s}
+.btn:hover{background:var(--glass)}.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,rgba(138,164,255,.55),rgba(197,139,255,.5));border-color:rgba(255,255,255,.35)}
+.btn.ghost{background:transparent}
+a.btn{text-decoration:none;display:inline-block}
+
+.status{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.status{grid-template-columns:1.3fr 1fr}}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-weight:600;font-size:.95rem;
+  background:var(--glass2);border:1px solid var(--glass-b)}
+.pill.new{color:var(--new);border-color:var(--new)}
+.pill.none{color:var(--mut)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);display:inline-block;flex:none}
+.dot.warn{background:var(--warn)}.dot.error{background:var(--bad)}.dot.pending{background:var(--mut)}
+.pulse{animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,211,238,.6)}100%{box-shadow:0 0 0 12px rgba(34,211,238,0)}}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{flex:1;min-width:92px;padding:10px 12px;border-radius:16px;background:var(--glass2);border:1px solid var(--glass-b);text-align:center}
+.stat b{display:block;font-size:1.35rem}.stat span{font-size:.78rem;color:var(--mut)}
+.jumps{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.jump{cursor:pointer;border:1px solid var(--glass-b);background:var(--glass2);color:var(--txt);border-radius:999px;padding:4px 11px;font:inherit;font-size:.85rem}
+.jump b{color:var(--new)}
+.warnbar{margin-top:10px;padding:9px 12px;border-radius:14px;background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.5);font-size:.9rem}
+
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+@media(min-width:700px){.filters{grid-template-columns:2fr 1fr 1fr auto auto}}
+.filters .full{grid-column:1/-1}
+input[type=search],input[type=text],select{width:100%;padding:10px 12px;border-radius:14px;border:1px solid var(--glass-b);
+  background:var(--glass2);color:var(--txt);font:inherit;font-size:.95rem;outline:none}
+input:focus,select:focus{border-color:var(--acc)}
+select option{color:#111}
+label.chk{display:flex;gap:8px;align-items:center;font-size:.92rem;cursor:pointer}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc)}
+
+details.tg{margin-bottom:12px;overflow:hidden}
+details.tg>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:10px;align-items:center}
+details.tg>summary::-webkit-details-marker{display:none}
+details.tg>summary::after{content:"›";margin-left:4px;font-size:1.5rem;color:var(--mut);transition:transform .2s;transform:rotate(90deg)}
+details.tg>summary .ttl{flex:1;min-width:0}
+details.step>summary .st-t{flex:1;min-width:0}
+details.tg[open]>summary::after{transform:rotate(-90deg)}
+.ico{font-size:1.5rem;flex:none}
+.ttl{font-weight:700;font-size:1.05rem;line-height:1.3}
+.ttl small{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+.body{padding:0 14px 14px;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1}}
+.cnt{font-size:.8rem;background:var(--glass2);border:1px solid var(--glass-b);border-radius:999px;padding:1px 9px;color:var(--mut);flex:none}
+summary .badge{flex:none}
+
+details.step{margin:8px 0;border-radius:16px;background:var(--glass2);border:1px solid var(--glass-b)}
+details.step>summary{list-style:none;cursor:pointer;padding:11px 12px;display:flex;gap:10px;align-items:center}
+details.step>summary::-webkit-details-marker{display:none}
+details.step>summary::after{content:"›";margin-left:2px;font-size:1.3rem;color:var(--mut);transition:transform .2s;transform:rotate(90deg)}
+details.step[open]>summary::after{transform:rotate(-90deg)}
+.num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;flex:none;font-weight:700;font-size:.9rem;
+  background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff}
+.num.done{background:var(--ok)}
+.st-t{font-weight:600;line-height:1.3}
+.step .body{padding:0 12px 12px}
+.desc{margin:4px 0 8px;color:var(--txt)}
+ul.tips{margin:6px 0 10px;padding-left:20px;color:var(--mut);font-size:.92rem}
+ul.tips li{margin:3px 0}
+.links{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+.sec-h{font-size:.85rem;color:var(--mut);margin:12px 0 6px;font-weight:600}
+
+.item{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;margin:7px 0;border-radius:14px;
+  background:var(--glass2);border:1px solid transparent}
+.item.is-new{border-color:rgba(34,211,238,.6);box-shadow:inset 0 0 0 1px rgba(34,211,238,.12)}
+.it-main{flex:1;min-width:0;color:inherit;text-decoration:none}
+.it-t{font-weight:500;word-break:break-word}
+.it-m{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center;margin-top:4px;font-size:.78rem;color:var(--mut)}
+.chip{border:1px solid var(--glass-b);border-radius:999px;padding:0 8px;font-size:.74rem;color:var(--txt);background:var(--glass2)}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;vertical-align:middle}
+.b-new{background:var(--new);color:#04222b}
+.star{appearance:none;border:0;background:none;color:var(--mut);font-size:1.35rem;line-height:1;cursor:pointer;padding:2px 4px}
+.star.on{color:#fbbf24}
+.empty{color:var(--mut);font-size:.92rem;margin:8px 2px}
+.more{margin-top:6px}
+
+.src{display:flex;gap:9px;align-items:flex-start;padding:8px 4px;border-bottom:1px solid var(--glass-b);font-size:.9rem}
+.src:last-child{border-bottom:0}
+.src .m{color:var(--mut);font-size:.8rem}
+.chg{display:flex;gap:8px;padding:6px 2px;font-size:.88rem}
+.chg .m{color:var(--mut);font-size:.78rem}
+
+.ck{display:flex;gap:10px;align-items:flex-start;padding:7px 2px}
+.ck span{flex:1}
+
+footer{margin-top:22px;color:var(--mut);font-size:.82rem;text-align:center}
+footer a{color:var(--acc)}
+
+.overlay{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;
+  background:rgba(5,8,25,.55);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.overlay[hidden]{display:none}
+.pop{max-width:540px;width:100%;max-height:84vh;overflow:auto;padding:18px;animation:pop .28s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{opacity:0;transform:scale(.92) translateY(14px)}to{opacity:1}}
+.pop h2{display:flex;gap:8px;align-items:center}
+#toasts{position:fixed;left:0;right:0;bottom:16px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none;padding:0 14px}
+.toast{pointer-events:auto;padding:10px 16px;border-radius:16px;max-width:520px;animation:pop .25s ease;
+  background:var(--glass);border:1px solid var(--glass-b);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:var(--shadow);font-size:.92rem}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+<main class="wrap">
+  <header class="glass card top">
+    <div>
+      <h1>🎓 शिक्षक भर्ती अपडेट – बिहार</h1>
+      <p class="sub">B.Ed · D.El.Ed · CTET · STET · BPSC शिक्षक भर्ती · कॉलेज की हर सूचना एक जगह</p>
+    </div>
+    <div class="row">
+      <button class="btn pri" id="btnRefresh" type="button">🔄 ताज़ा करें</button>
+      <button class="btn" id="btnNotif" type="button">🔔 ब्राउज़र सूचना</button>
+      <button class="btn" id="btnTheme" type="button" aria-label="थीम बदलें">🌓</button>
+    </div>
+  </header>
+
+  <section class="glass card" id="dash" aria-live="polite"></section>
+
+  <section class="glass filters" id="filters">
+    <input type="search" id="fq" class="full" placeholder="🔍 खोजिए: जैसे TRE, B.Ed, इतिहास, पटना…" aria-label="खोज">
+    <select id="ftype" aria-label="सूचना का प्रकार"></select>
+    <select id="fsub" aria-label="विषय"></select>
+    <label class="chk"><input type="checkbox" id="fnew"> सिर्फ़ नई</label>
+    <div class="row"><button class="btn" id="fall" type="button">सब खोलें</button><button class="btn" id="fnone" type="button">सब बंद</button><button class="btn ghost" id="freset" type="button">रीसेट</button></div>
+  </section>
+
+  <div id="paths"></div>
+  <div id="extra"></div>
+
+  <footer>
+    <p>यह साइट सरकारी साइटों के लिंक अपने-आप जमा करती है। फॉर्म भरने, शुल्क देने या पात्रता तय करने से पहले <b>आधिकारिक विज्ञापन खुद पढ़ें</b>। फर्जी साइटों और एजेंटों से बचें।</p>
+  </footer>
+</main>
+
+<div class="overlay" id="popup" hidden role="dialog" aria-modal="true" aria-labelledby="popTitle">
+  <div class="glass pop" id="popBox"></div>
+</div>
+<div id="toasts"></div>
+
+<script>
+(function(){
+'use strict';
+
+/* ---------------- छोटे औज़ार ---------------- */
+var $ = function(s,r){return (r||document).querySelector(s)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var MONTHS=['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्तूबर','नवंबर','दिसंबर'];
+function istParts(s){
+  var d=(s instanceof Date)?s:new Date(s); if(isNaN(d)) return null;
+  var p={}; new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Kolkata',hour12:false,year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'})
+    .formatToParts(d).forEach(function(x){p[x.type]=x.value});
+  p.hour=String(parseInt(p.hour,10)%24); return p;
+}
+function hm(p){var h=parseInt(p.hour,10),ap=h<12?'सुबह':(h<16?'दोपहर':(h<19?'शाम':'रात')),h12=h%12||12;return ap+' '+h12+':'+p.minute}
+function tzFmt(s,o){ // सिर्फ़ समय चाहिए तो o.hour दें
+  var p=istParts(s); if(!p) return String(s); return hm(p);
+}
+function fmtDT(s){var p=istParts(s); if(!p) return String(s); return p.day+' '+MONTHS[parseInt(p.month,10)-1]+', '+hm(p)}
+function fmtDate(d){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d); if(!m) return d; return parseInt(m[3],10)+' '+MONTHS[parseInt(m[2],10)-1]+' '+m[1]}
+function ago(s){
+  var t=Date.parse(s); if(isNaN(t)) return '';
+  var m=Math.floor((Date.now()-t)/60000);
+  if(m<1) return 'अभी'; if(m<60) return m+' मिनट पहले';
+  var h=Math.floor(m/60); if(h<24) return h+' घंटे पहले';
+  var d=Math.floor(h/24); if(d<30) return d+' दिन पहले';
+  return fmtDT(s);
+}
+
+/* ---------------- स्थिर जानकारी ---------------- */
+var TYPE_LABEL={notification:'अधिसूचना/विज्ञापन',form:'आवेदन/फॉर्म',admit:'एडमिट कार्ड',result:'रिज़ल्ट',answer:'आंसर की/आपत्ति',exam:'परीक्षा/सिलेबस',counselling:'काउंसलिंग/सीट'};
+var TOPIC_JUMP=[
+  ['deled','D.El.Ed','step-deled'],['bed','B.Ed','step-bed1'],['ctet','CTET/TET','step-tet1'],['stet','STET','step-stet9'],
+  ['bpsc_tre','BPSC TRE','path-prt'],['asst_prof','सहायक प्रोफेसर','step-asst'],['net','UGC NET','step-net'],['university','विश्वविद्यालय','sec-university'],['other_state','अन्य राज्य','sec-other']
+];
+
+var L_BPSC=[{t:'BPSC की साइट',u:'https://bpsc.bihar.gov.in/'},{t:'BPSC ऑनलाइन आवेदन',u:'https://onlinebpsc.bihar.gov.in/'}];
+var L_BED=[{t:'बिहार B.Ed CET पोर्टल',u:'https://biharcetbed-brabu.in/'},{t:'BRABU मुज़फ़्फ़रपुर',u:'https://brabu.ac.in/'}];
+var L_TET=[{t:'CTET (CBSE)',u:'https://ctet.nic.in/'}];
+var L_STET=[{t:'बिहार STET पोर्टल',u:'https://bsebstet.org/'},{t:'STET पंजीकरण',u:'https://stetregistration.cbrt.co.in/'}];
+var TIP_SUBJ='आपके स्नातक का विषय स्कूल के किस विषय/पद में गिना जाएगा (जैसे समाजशास्त्र, इतिहास, भूगोल आदि का सामाजिक विज्ञान या संबंधित विषय में), यह हर विज्ञापन की योग्यता-तालिका में देखिए।';
+var TIP_BPSC=['आवेदन से पहले BPSC के पोर्टल पर OTR (वन टाइम रजिस्ट्रेशन) करना पड़ता है; मोबाइल और ईमेल चालू रखिए','फॉर्म में पद/विषय, प्रमाणपत्र अपलोड और शुल्क भुगतान होता है; आख़िरी तारीख़ से 2–3 दिन पहले भर दीजिए','चयन प्रक्रिया (लिखित परीक्षा, दस्तावेज़ सत्यापन आदि) हर विज्ञापन में लिखी होती है'];
+
+var PATHS=[
+ {id:'prt',ico:'🎒',title:'प्राथमिक शिक्षक (कक्षा 1 से 5)',sub:'D.El.Ed → TET/CTET पेपर 1 → BPSC शिक्षक भर्ती',steps:[
+  {id:'deled',title:'D.El.Ed में दाख़िला',topics:['deled'],
+   desc:'बिहार में D.El.Ed (2 वर्ष) का दाख़िला BSEB की संयुक्त प्रवेश परीक्षा और काउंसलिंग से होता है।',
+   tips:['आम क्रम: ऑनलाइन फॉर्म → प्रवेश परीक्षा → रिज़ल्ट → काउंसलिंग (CAF) → कॉलेज आवंटन → नामांकन','12वीं/स्नातक में न्यूनतम अंक, उम्र और सीटों का बँटवारा हर सत्र की अधिसूचना में बदल सकता है, इसलिए फॉर्म से पहले पढ़िए'],
+   links:[{t:'BSEB D.El.Ed पोर्टल',u:'https://bsebdeled.com/'},{t:'D.El.Ed पंजीकरण',u:'https://deledregistration.cbrt.co.in/'}]},
+  {id:'tet1',title:'पात्रता परीक्षा: CTET पेपर 1 / बिहार TET',topics:['ctet','tet'],
+   desc:'कक्षा 1–5 के लिए शिक्षक पात्रता परीक्षा पास करना आम तौर पर ज़रूरी होता है। कौन सी TET मान्य है, यह BPSC के विज्ञापन में लिखा होता है।',
+   tips:['CTET आम तौर पर साल में एक या दो बार होती है','प्रमाणपत्र/स्कोरकार्ड संभालकर रखिए; वैधता की शर्त विज्ञापन में देखिए'],links:L_TET},
+  {id:'tre15',title:'BPSC शिक्षक भर्ती (TRE) – कक्षा 1–5',topics:['bpsc_tre'],level:'1-5',
+   desc:'पात्रता पूरी होने पर BPSC की शिक्षक भर्ती का फॉर्म भरिए।',tips:TIP_BPSC,links:L_BPSC}
+ ]},
+ {id:'upr',ico:'📘',title:'उच्च प्राथमिक शिक्षक (कक्षा 6 से 8)',sub:'स्नातक → B.Ed → TET/CTET पेपर 2 → BPSC शिक्षक भर्ती',steps:[
+  {id:'grad68',title:'स्नातक (किसी भी विषय में)',topics:null,
+   desc:'BA / BSc / BCom आदि। आपका स्नातक विषय आगे के पद का आधार बनता है।',tips:['स्नातक में न्यूनतम अंक और आरक्षण की छूट विज्ञापन में लिखी होती है',TIP_SUBJ],links:[]},
+  {id:'bed1',title:'B.Ed में दाख़िला (बिहार B.Ed CET)',topics:['bed'],
+   desc:'B.Ed का दाख़िला बिहार की संयुक्त प्रवेश परीक्षा (CET) और काउंसलिंग से होता है।',
+   tips:['2026 में यह परीक्षा BRABU मुज़फ़्फ़रपुर ने कराई। हर साल कोई एक विश्वविद्यालय कराता है, इसलिए संस्था और साइट बदल सकती है','आम क्रम: ऑनलाइन फॉर्म → एडमिट कार्ड → परीक्षा → आंसर की/आपत्ति → रिज़ल्ट → काउंसलिंग → कॉलेज आवंटन → नामांकन'],links:L_BED},
+  {id:'tet2',title:'पात्रता परीक्षा: CTET पेपर 2 / बिहार TET',topics:['ctet','tet'],
+   desc:'कक्षा 6–8 के लिए पेपर 2 की पात्रता माँगी जाती है। मान्य परीक्षा विज्ञापन में देखिए।',tips:['CTET आम तौर पर साल में एक या दो बार होती है'],links:L_TET},
+  {id:'tre68',title:'BPSC शिक्षक भर्ती (TRE) – कक्षा 6–8',topics:['bpsc_tre'],level:'6-8',
+   desc:'विषय-वार पद और योग्यता विज्ञापन में मिलेगी।',tips:TIP_BPSC,links:L_BPSC}
+ ]},
+ {id:'sec',ico:'📗',title:'माध्यमिक शिक्षक (कक्षा 9 से 10)',sub:'स्नातक → B.Ed → बिहार STET पेपर 1 → BPSC शिक्षक भर्ती',steps:[
+  {id:'grad910',title:'स्नातक (संबंधित विषय में)',topics:null,
+   desc:'कक्षा 9–10 के पद विषय-वार होते हैं (हिंदी, अंग्रेज़ी, गणित, विज्ञान, सामाजिक विज्ञान, संस्कृत, उर्दू आदि)।',tips:[TIP_SUBJ],links:[]},
+  {id:'bed2',title:'B.Ed में दाख़िला',topics:['bed'],desc:'स्नातक के बाद B.Ed (बिहार B.Ed CET से)।',tips:['तारीख़ें और काउंसलिंग की सूचनाएँ नीचे अपने-आप दिखेंगी'],links:L_BED},
+  {id:'stet9',title:'बिहार STET पेपर 1 (कक्षा 9–10)',topics:['stet'],
+   desc:'STET माध्यमिक शिक्षक पात्रता परीक्षा है, जिसे BSEB कराता है। 2026 की अधिसूचना के अनुसार पेपर 1 कक्षा 9–10 और पेपर 2 कक्षा 11–12 के लिए है।',
+   tips:['फॉर्म, एडमिट कार्ड, रिज़ल्ट सब नीचे की सूचनाओं में आएँगे','योग्यता और विषयों की सूची हर बार की अधिसूचना में देखिए'],links:L_STET},
+  {id:'tre910',title:'BPSC शिक्षक भर्ती (TRE) – कक्षा 9–10',topics:['bpsc_tre'],level:'9-10',
+   desc:'विषय-वार पद और योग्यता विज्ञापन में मिलेगी।',tips:TIP_BPSC,links:L_BPSC}
+ ]},
+ {id:'hs',ico:'📕',title:'उच्च माध्यमिक शिक्षक (कक्षा 11 से 12)',sub:'स्नातक → स्नातकोत्तर → B.Ed → STET पेपर 2 → BPSC शिक्षक भर्ती',steps:[
+  {id:'grad1112',title:'स्नातक',topics:null,desc:'किसी मान्य विश्वविद्यालय से स्नातक।',tips:[],links:[]},
+  {id:'pg1112',title:'स्नातकोत्तर (MA / MSc / MCom) में दाख़िला',topics:['ma'],
+   desc:'कक्षा 11–12 के लिए आम तौर पर उसी विषय में स्नातकोत्तर माँगा जाता है। विषय-वार योग्यता विज्ञापन में देखिए।',
+   tips:['अपने विश्वविद्यालय की PG प्रवेश सूचनाएँ नीचे "विश्वविद्यालय" वाले हिस्से में भी दिखेंगी'],links:[]},
+  {id:'bed3',title:'B.Ed',topics:['bed'],desc:'शिक्षक पद के लिए B.Ed की शर्त विज्ञापन में देखिए।',tips:[],links:L_BED},
+  {id:'stet12',title:'बिहार STET पेपर 2 (कक्षा 11–12)',topics:['stet'],desc:'उच्च माध्यमिक शिक्षक पात्रता के लिए STET पेपर 2।',tips:[],links:L_STET},
+  {id:'tre1112',title:'BPSC शिक्षक भर्ती (TRE) – कक्षा 11–12',topics:['bpsc_tre'],level:'11-12',
+   desc:'विषय-वार पद और योग्यता विज्ञापन में मिलेगी।',tips:TIP_BPSC,links:L_BPSC}
+ ]},
+ {id:'prof',ico:'🎓',title:'कॉलेज/विश्वविद्यालय शिक्षक (सहायक प्रोफेसर)',sub:'स्नातक → स्नातकोत्तर → UGC NET → सहायक प्रोफेसर भर्ती',steps:[
+  {id:'gradp',title:'स्नातक',topics:null,desc:'पहली सीढ़ी: किसी भी मान्य विश्वविद्यालय से स्नातक।',tips:[],links:[]},
+  {id:'pgp',title:'स्नातकोत्तर (MA / MSc आदि)',topics:['ma','university'],
+   desc:'सहायक प्रोफेसर के लिए आम तौर पर उसी विषय में स्नातकोत्तर चाहिए। विषय चुनते समय आगे की पात्रता सोच लीजिए।',
+   tips:['प्रवेश की सूचनाएँ बिहार के विश्वविद्यालयों की साइटों से यहाँ अपने-आप आती हैं'],links:[]},
+  {id:'net',title:'UGC NET / JRF',topics:['net'],
+   desc:'NTA द्वारा कराई जाने वाली पात्रता परीक्षा।',tips:['पूरी शर्तें (अंक, पीएच.डी. का विकल्प) UGC के नियम और हर विज्ञापन में देखिए'],links:[{t:'UGC NET (NTA)',u:'https://ugcnet.nta.ac.in/'}]},
+  {id:'phd',title:'पीएच.डी. (वैकल्पिक/कुछ मामलों में ज़रूरी)',topics:null,
+   desc:'कई जगह पीएच.डी. NET का विकल्प या अतिरिक्त योग्यता होती है। इसकी शर्तें भर्ती-विज्ञापन में पढ़िए।',tips:[],links:[]},
+  {id:'asst',title:'सहायक प्रोफेसर भर्ती (बिहार)',topics:['asst_prof'],
+   desc:'बिहार के कॉलेजों/विश्वविद्यालयों में सहायक प्रोफेसर के पद। विषय-वार रिक्तियाँ विज्ञापन में होती हैं।',tips:['आवेदन, विषय, श्रेणी और शुल्क की सूचना विज्ञापन में होती है'],links:[{t:'BPSC की साइट',u:'https://bpsc.bihar.gov.in/'}]}
+ ]},
+ {id:'more',ico:'✨',title:'अन्य शिक्षक पद (आगे के विकल्प)',sub:'KVS · NVS · विशेष शिक्षक · शारीरिक शिक्षक',steps:[
+  {id:'other',title:'KVS / NVS / विशेष शिक्षक / शारीरिक शिक्षक',topics:['other_jobs'],
+   desc:'केंद्रीय स्कूलों और विशेष पदों की सूचनाएँ।',tips:['इनकी पात्रता अलग होती है (जैसे CTET, B.Ed, विशेष शिक्षा की डिग्री)। हर विज्ञापन में देखिए'],
+   links:[{t:'KVS',u:'https://kvsangathan.nic.in/'},{t:'NVS',u:'https://navodaya.gov.in/'}]}
+ ]}
+];
+
+var CHECKLIST=[
+ 'आधार कार्ड, पासपोर्ट साइज़ फोटो और हस्ताक्षर का स्कैन तैयार रखिए',
+ '10वीं, 12वीं, स्नातक (और जहाँ ज़रूरी हो B.Ed/D.El.Ed/CTET) के प्रमाणपत्र और अंकपत्र',
+ 'जाति / आय / EWS / दिव्यांग प्रमाणपत्र (अगर आरक्षण या छूट लेनी हो)',
+ 'बिहार का निवास प्रमाणपत्र (जहाँ माँगा जाए)',
+ 'चालू मोबाइल नंबर और ईमेल (OTP और सूचना के लिए बंद न होने दें)',
+ 'BPSC का OTR/रजिस्ट्रेशन नंबर और पासवर्ड सुरक्षित रखिए',
+ 'ऑनलाइन शुल्क के लिए UPI / बैंक खाता तैयार रखिए',
+ 'फॉर्म की PDF और भुगतान की रसीद डाउनलोड करके सँभालिए',
+ 'आख़िरी तारीख़ से 2–3 दिन पहले फॉर्म भर दीजिए; आख़िरी दिन साइट धीमी हो जाती है',
+ 'सिर्फ़ आधिकारिक साइट पर आवेदन कीजिए; पैसे लेकर फॉर्म भरने का दावा करने वालों से बचिए'
+];
+
+/* ---------------- स्थिति ---------------- */
+var DATA=null, LOADERR=null;
+var F={q:'',type:'',subject:'',onlyNew:false};
+var OPEN=new Set(lsGet('open',['path-prt']));
+var DONE=lsGet('done',{});
+var SAVED=new Set(lsGet('saved',[]));
+var SEEN=new Set(lsGet('seen',[]));
+var NOTIFIED=new Set(lsGet('notified',[]));
+var CK=lsGet('ck',{});
+var COLLEGE=lsGet('college','');
+var MORE={};
+var ITEMS=[];
+
+function persist(){
+  lsSet('open',Array.from(OPEN)); lsSet('done',DONE); lsSet('saved',Array.from(SAVED));
+  lsSet('seen',Array.from(SEEN).slice(-2500)); lsSet('notified',Array.from(NOTIFIED).slice(-2500)); lsSet('ck',CK);
+}
+
+/* ---------------- डेटा तैयार करना ---------------- */
+function prepare(){
+  var win=(DATA.new_window_hours||48)*3600000, now=Date.now();
+  ITEMS=(DATA.items||[]).map(function(it){
+    it.topics=it.topics||[]; it.types=it.types||[]; it.levels=it.levels||[]; it.subjects=it.subjects||[];
+    it._t=Date.parse(it.first_seen)||0;
+    it._new=!it.baseline && (now-it._t)<win;
+    it._hay=(it.title+' '+it.source_name+' '+it.subjects.join(' ')+' '+(it.state||'')).toLowerCase();
+    return it;
+  });
+  ITEMS.sort(function(a,b){return (b._t-a._t)||((a.rank||0)-(b.rank||0))});
+}
+function pass(it){
+  if(F.onlyNew && !it._new) return false;
+  if(F.type && it.types.indexOf(F.type)<0) return false;
+  if(F.subject && it.subjects.indexOf(F.subject)<0) return false;
+  if(F.q && it._hay.indexOf(F.q.toLowerCase())<0) return false;
+  return true;
+}
+function inBihar(it){return it.region!=='other'}
+function matchStep(it,step){
+  if(!step.topics) return false;
+  var ok=false; for(var i=0;i<it.topics.length;i++){ if(step.topics.indexOf(it.topics[i])>=0){ok=true;break} }
+  if(!ok) return false;
+  if(step.level && it.levels.length && it.levels.indexOf(step.level)<0) return false;
+  return true;
+}
+
+/* ---------------- HTML टुकड़े ---------------- */
+function itemHTML(it){
+  var chips='';
+  it.types.forEach(function(t){chips+='<span class="chip">'+esc(TYPE_LABEL[t]||t)+'</span>'});
+  it.subjects.slice(0,3).forEach(function(s){chips+='<span class="chip">'+esc(s)+'</span>'});
+  return '<div class="item'+(it._new?' is-new':'')+'">'+
+    '<a class="it-main" href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+
+    '<div class="it-t">'+(it._new?'<span class="badge b-new">नया</span> ':'')+esc(it.title)+'</div>'+
+    '<div class="it-m"><span>'+esc(it.source_name)+'</span><span>·</span><span>'+esc(ago(it.first_seen))+'</span>'+
+    (it.date_hint?'<span class="chip">📅 '+esc(fmtDate(it.date_hint))+'</span>':'')+chips+'</div></a>'+
+    '<button class="star'+(SAVED.has(it.id)?' on':'')+'" type="button" data-save="'+esc(it.id)+'" aria-label="सेव करें">'+(SAVED.has(it.id)?'★':'☆')+'</button></div>';
+}
+function listHTML(arr,key,limit){
+  if(!ITEMS.length) return '<p class="empty">अभी पहली जाँच बाकी है। जाँच पूरी होते ही सूचनाएँ यहाँ दिखेंगी।</p>';
+  if(!arr.length) return '<p class="empty">इस फ़िल्टर में अभी कोई सूचना नहीं।</p>';
+  var lim=MORE[key]?arr.length:limit, h=arr.slice(0,lim).map(itemHTML).join('');
+  if(arr.length>lim) h+='<button class="btn ghost more" type="button" data-more="'+esc(key)+'">और '+(arr.length-lim)+' दिखाएँ</button>';
+  return h;
+}
+function linksHTML(links){
+  if(!links||!links.length) return '';
+  return '<div class="links">'+links.map(function(l){return '<a class="btn" href="'+esc(l.u)+'" target="_blank" rel="noopener noreferrer">🔗 '+esc(l.t)+'</a>'}).join('')+'</div>';
+}
+function newBadge(n){return n?'<span class="badge b-new">'+n+' नया</span>':''}
+function section(key,ico,title,sub,count,nNew,body){
+  return '<details class="glass tg" data-key="'+esc(key)+'" id="'+esc(key)+'"'+(OPEN.has(key)?' open':'')+'>'+
+    '<summary><span class="ico">'+ico+'</span><span class="ttl">'+esc(title)+(sub?'<small>'+esc(sub)+'</small>':'')+'</span>'+
+    (count!=null?'<span class="cnt">'+count+'</span>':'')+newBadge(nNew)+'</summary><div class="body">'+body+'</div></details>';
+}
+function stepHTML(step,i,bihar){
+  var key='step-'+step.id, items=step.topics?bihar.filter(function(it){return matchStep(it,step)&&pass(it)}):[];
+  var nNew=items.filter(function(x){return x._new}).length, done=!!DONE[step.id];
+  var body='<p class="desc">'+esc(step.desc||'')+'</p>';
+  if(step.tips&&step.tips.length) body+='<ul class="tips">'+step.tips.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>';
+  body+=linksHTML(step.links);
+  if(step.topics){ body+='<div class="sec-h">📌 ताज़ा सूचनाएँ</div>'+listHTML(items,key,6) }
+  body+='<label class="chk" style="margin-top:10px"><input type="checkbox" data-done="'+esc(step.id)+'"'+(done?' checked':'')+'> मैंने यह चरण पूरा कर लिया</label>';
+  return '<details class="step" data-key="'+esc(key)+'" id="'+esc(key)+'"'+(OPEN.has(key)?' open':'')+'><summary>'+
+    '<span class="num'+(done?' done':'')+'">'+(done?'✓':(i+1))+'</span><span class="st-t">'+esc(step.title)+'</span>'+
+    (step.topics?'<span class="cnt">'+items.length+'</span>':'')+newBadge(nNew)+'</summary><div class="body">'+body+'</div></details>';
+}
+function pathHTML(p,bihar){
+  var total=p.steps.length, dn=p.steps.filter(function(s){return DONE[s.id]}).length, nNew=0, cnt=0;
+  p.steps.forEach(function(s){ if(s.topics){ var a=bihar.filter(function(it){return matchStep(it,s)&&pass(it)}); cnt+=a.length; nNew+=a.filter(function(x){return x._new}).length } });
+  var body=p.steps.map(function(s,i){return stepHTML(s,i,bihar)}).join('');
+  return section('path-'+p.id,p.ico,p.title,p.sub+' · '+dn+'/'+total+' चरण पूरे',cnt,nNew,body);
+}
+
+/* ---------------- डैशबोर्ड ---------------- */
+function dashHTML(){
+  if(LOADERR && !DATA){
+    return '<h2>⚠ डेटा नहीं खुला</h2><p class="empty">data.json नहीं मिली ('+esc(LOADERR)+'). अगर आपने इस फ़ाइल को सीधे फ़ोन/कंप्यूटर में खोला है तो इसे गिटहब पेजेस के पते से खोलिए।</p>';
+  }
+  var srcs=DATA.sources||{}, ids=Object.keys(srcs);
+  var okN=ids.filter(function(k){return srcs[k].status==='ok'||srcs[k].status==='warn'}).length;
+  var errN=ids.filter(function(k){return srcs[k].status==='error'}).length;
+  var recent=ITEMS.filter(function(x){return x._new});
+  var run=DATA.run||{}, lastNew=run.new_count||0;
+  var lc=DATA.last_checked, h='<div class="status"><div>';
+  if(!lc){
+    h+='<h2>🔎 सूचना की स्थिति</h2><span class="pill none"><span class="dot pending"></span> पहली जाँच बाकी है</span>'+
+       '<p class="sub" style="margin-top:8px">गिटहब Actions एक बार चलते ही सारी साइटें जाँची जाएँगी और यहाँ सूचनाएँ दिखने लगेंगी।</p>';
+  } else {
+    var iv=DATA.interval_hours||2, nextT=new Date(Date.parse(lc)+iv*3600000);
+    h+='<h2>🔎 सूचना की स्थिति</h2>';
+    if(run.first_run) h+='<span class="pill none"><span class="dot"></span> पहली जाँच पूरी हुई</span><p class="sub" style="margin-top:8px">अब से जो भी नई सूचना आएगी वह "नया" के निशान के साथ यहाँ ऊपर दिखेगी।</p>';
+    else if(lastNew>0) h+='<span class="pill new"><span class="dot pulse" style="background:var(--new)"></span> पिछली जाँच में '+lastNew+' नई सूचना मिली</span>';
+    else h+='<span class="pill none"><span class="dot"></span> पिछली जाँच में कोई नई सूचना नहीं</span>';
+    h+='<p class="sub" style="margin-top:8px">आख़िरी जाँच: <b>'+esc(fmtDT(lc))+'</b> ('+esc(ago(lc))+')<br>अगली जाँच लगभग: '+esc(tzFmt(nextT,{hour:'numeric',minute:'2-digit'}))+' (हर '+iv+' घंटे में)</p>';
+    var stale=(Date.now()-Date.parse(lc))>iv*3*3600000;
+    if(stale) h+='<div class="warnbar">⚠ आख़िरी जाँच काफ़ी पुरानी है। गिटहब के Actions टैब में देखिए कि workflow चल रहा है या नहीं।</div>';
+  }
+  h+='</div><div class="stats">'+
+    '<div class="stat"><b>'+recent.length+'</b><span>नई ('+(DATA.new_window_hours||48)+' घंटे में)</span></div>'+
+    '<div class="stat"><b>'+ITEMS.length+'</b><span>कुल सूचनाएँ</span></div>'+
+    '<div class="stat"><b>'+okN+'/'+ids.length+'</b><span>साइटें चालू</span></div></div></div>';
+  if(errN) h+='<div class="warnbar">⚠ '+errN+' साइट नहीं खुल रही। विवरण नीचे "बदलाव और समस्या" में है।</div>';
+
+  h+='<h2 style="margin-top:14px">🆕 नई सूचनाएँ</h2>';
+  if(!recent.length){ h+='<p class="empty">अभी कोई नई सूचना नहीं।</p>'; }
+  else { h+=listHTML(recent,'dash-new',8); }
+
+  var jumps='';
+  TOPIC_JUMP.forEach(function(t){
+    var n=recent.filter(function(x){return x.topics.indexOf(t[0])>=0}).length;
+    if(n) jumps+='<button class="jump" type="button" data-jump="'+t[2]+'">'+esc(t[1])+' <b>'+n+'</b></button>';
+  });
+  if(jumps) h+='<div class="jumps">'+jumps+'</div>';
+  return h;
+}
+
+/* ---------------- बाकी हिस्से ---------------- */
+function groupBy(arr,fn){var o={},k=[];arr.forEach(function(x){var g=fn(x); if(!o[g]){o[g]=[];k.push(g)} o[g].push(x)});return {map:o,keys:k}}
+function groupedHTML(arr,prefix){
+  if(!ITEMS.length) return '<p class="empty">अभी पहली जाँच बाकी है।</p>';
+  if(!arr.length) return '<p class="empty">इस फ़िल्टर में अभी कोई सूचना नहीं।</p>';
+  var g=groupBy(arr,function(x){return x.source_name}), h='';
+  g.keys.forEach(function(name){
+    var list=g.map[name], key=prefix+name, n=list.filter(function(x){return x._new}).length;
+    h+='<details class="step" data-key="'+esc(key)+'"'+(OPEN.has(key)?' open':'')+'><summary><span class="st-t">'+esc(name)+'</span><span class="cnt">'+list.length+'</span>'+newBadge(n)+'</summary><div class="body">'+listHTML(list,key,6)+'</div></details>';
+  });
+  return h;
+}
+function sourcesHTML(){
+  var srcs=DATA.sources||{}, order={error:0,warn:1,ok:2,pending:3};
+  var ids=Object.keys(srcs).sort(function(a,b){return (order[srcs[a].status]-order[srcs[b].status])||(srcs[a].name>srcs[b].name?1:-1)});
+  if(!ids.length) return '<p class="empty">अभी कोई जाँच नहीं हुई।</p>';
+  var labels={error:'नहीं खुली',warn:'चेतावनी',ok:'चालू',pending:'जाँच बाकी'};
+  return ids.map(function(id){
+    var s=srcs[id], msg='';
+    if(s.status==='error') msg=esc(s.last_error||'')+' · लगातार '+(s.consecutive_failures||0)+' बार';
+    else if(s.status==='warn') msg=esc(s.warning||'');
+    else if(s.status==='ok') msg=(s.item_count||0)+' सूचनाएँ मिलीं · आख़िरी सफल जाँच '+esc(ago(s.last_ok))+(s.ssl_insecure?' · साइट का SSL प्रमाणपत्र ठीक नहीं':'');
+    return '<div class="src"><span class="dot '+esc(s.status)+'" style="margin-top:8px"></span><div style="flex:1;min-width:0"><b>'+esc(s.name)+'</b> <span class="m">'+esc(labels[s.status]||'')+'</span><div class="m">'+msg+'</div></div>'+
+      '<a class="btn ghost" href="'+esc(s.final_url||s.url)+'" target="_blank" rel="noopener noreferrer">खोलें</a></div>';
+  }).join('');
+}
+function changesHTML(){
+  var ch=(DATA.changes||[]).slice(0,40);
+  if(!ch.length) return '<p class="empty">अभी कोई बदलाव दर्ज नहीं हुआ।</p>';
+  var ic={new_items:'🆕',page_changed:'🔁',down:'🔴',recovered:'🟢',structure:'🛠'};
+  return ch.map(function(c){
+    return '<div class="chg"><span>'+(ic[c.kind]||'•')+'</span><div><b>'+esc(c.source_name)+'</b>: '+esc(c.text)+'<div class="m">'+esc(fmtDT(c.time))+'</div></div></div>';
+  }).join('');
+}
+function problemsBody(){
+  return '<div class="sec-h">साइटों की हालत</div>'+sourcesHTML()+'<div class="sec-h">बदलावों का रिकॉर्ड</div>'+changesHTML();
+}
+function collegeBody(){
+  var h='<p class="desc">अपने कॉलेज/विश्वविद्यालय का नाम या कोई शब्द लिखिए। उससे जुड़ी सारी सूचनाएँ यहाँ छँटकर आएँगी।</p>'+
+    '<input type="text" id="college" placeholder="जैसे: पटना, मगध, LNMU, B.Ed कॉलेज का नाम" value="'+esc(COLLEGE)+'">'+
+    '<p class="sub" style="margin:8px 0">खास कॉलेज की अपनी साइट जोड़ने के लिए उसका पता sources.json में डाल दीजिए; फिर उसकी हर सूचना अपने-आप आएगी।</p>';
+  var q=COLLEGE.trim().toLowerCase();
+  if(!q) return h+'<p class="empty">ऊपर नाम लिखिए।</p>';
+  var arr=ITEMS.filter(function(it){return it._hay.indexOf(q)>=0 && (!F.onlyNew||it._new)});
+  return h+listHTML(arr,'college',10);
+}
+function checklistBody(){
+  return CHECKLIST.map(function(t,i){
+    return '<label class="ck"><input type="checkbox" data-ck="'+i+'"'+(CK[i]?' checked':'')+'><span>'+esc(t)+'</span></label>';
+  }).join('');
+}
+
+/* ---------------- पूरा पन्ना बनाना ---------------- */
+function render(){
+  $('#dash').innerHTML=dashHTML();
+  if(!DATA){ $('#paths').innerHTML=''; $('#extra').innerHTML=''; return }
+  var bihar=ITEMS.filter(inBihar);
+  $('#paths').innerHTML=PATHS.map(function(p){return pathHTML(p,bihar)}).join('');
+
+  var uni=bihar.filter(function(it){return it.topics.indexOf('university')>=0 && pass(it)});
+  var oth=ITEMS.filter(function(it){return it.region==='other' && pass(it)});
+  var all=bihar.filter(pass);
+  var saved=ITEMS.filter(function(it){return SAVED.has(it.id)});
+  var srcs=DATA.sources||{}, bad=Object.keys(srcs).filter(function(k){return srcs[k].status==='error'||srcs[k].status==='warn'}).length;
+  var nn=function(a){return a.filter(function(x){return x._new}).length};
+
+  var html='';
+  html+=section('sec-university','🏛','बिहार के विश्वविद्यालय और कॉलेज','दाख़िला, परीक्षा, रिज़ल्ट और नोटिस',uni.length,nn(uni),groupedHTML(uni,'uni-'));
+  html+=section('sec-other','🗺','अन्य राज्यों की शिक्षक भर्ती','बिहार के बाहर की सूचनाएँ',oth.length,nn(oth),groupedHTML(oth,'oth-'));
+  html+=section('sec-college','🔎','मेरा कॉलेज','अपने कॉलेज की सूचनाएँ खोजिए',null,0,collegeBody());
+  html+=section('sec-saved','⭐','मेरी सेव की हुई सूचनाएँ','तारे (☆) पर दबाकर सेव कीजिए',saved.length,0,saved.length?saved.map(itemHTML).join(''):'<p class="empty">अभी कुछ सेव नहीं है।</p>');
+  html+=section('sec-ck','✅','आवेदन से पहले की चेकलिस्ट','ज़रूरी कागज़ात और सावधानियाँ',null,0,checklistBody());
+  html+=section('sec-all','📚','सभी सूचनाएँ (बिहार)','हर साइट से मिली सारी सूचनाएँ, नई पहले',all.length,nn(all),listHTML(all,'all',15));
+  html+=section('sec-problems','🛠','बदलाव और समस्या','कौन सी साइट बदली या नहीं खुली',bad||null,0,problemsBody());
+  $('#extra').innerHTML=html;
+
+  // फ़िल्टर के विकल्प (एक बार)
+  var ft=$('#ftype'); if(!ft.options.length){
+    ft.innerHTML='<option value="">सब प्रकार</option>'+Object.keys(TYPE_LABEL).map(function(k){return '<option value="'+k+'">'+esc(TYPE_LABEL[k])+'</option>'}).join('');
+  }
+  var fs=$('#fsub'); var subs=(DATA.meta&&DATA.meta.subjects)||[];
+  if(fs.options.length!==subs.length+1){
+    fs.innerHTML='<option value="">सब विषय</option>'+subs.map(function(s){return '<option value="'+esc(s)+'">'+esc(s)+'</option>'}).join('');
+    fs.value=F.subject;
+  }
+}
+
+/* ---------------- पॉपअप और सूचनाएँ ---------------- */
+function toast(msg){
+  var el=document.createElement('div'); el.className='toast'; el.textContent=msg;
+  $('#toasts').appendChild(el); setTimeout(function(){el.remove()},3600);
+}
+var POPITEMS=[];
+function showPopup(list){
+  POPITEMS=list;
+  var h='<h2>🔔 '+list.length+' नई सूचना'+(list.length>1?'एँ':'')+' आई'+(list.length>1?' हैं':' है')+'</h2>';
+  h+=list.slice(0,8).map(itemHTML).join('');
+  if(list.length>8) h+='<p class="empty">… और '+(list.length-8)+' सूचनाएँ डैशबोर्ड में हैं।</p>';
+  h+='<div class="row" style="margin-top:12px"><button class="btn pri" type="button" data-pop="ok">ठीक है, देख लिया</button><button class="btn" type="button" data-pop="dash">डैशबोर्ड पर जाएँ</button></div>';
+  $('#popBox').innerHTML=h; $('#popup').hidden=false;
+}
+function closePopup(){
+  POPITEMS.forEach(function(it){SEEN.add(it.id)}); POPITEMS=[]; persist(); $('#popup').hidden=true;
+}
+function browserNotify(list){
+  if(!('Notification' in window) || Notification.permission!=='granted' || !lsGet('notifOn',false)) return;
+  var fresh=list.filter(function(it){return !NOTIFIED.has(it.id)});
+  if(!fresh.length) return;
+  fresh.forEach(function(it){NOTIFIED.add(it.id)}); persist();
+  try{
+    var n=new Notification(fresh.length+' नई शिक्षक-भर्ती सूचना',{body:fresh.slice(0,3).map(function(x){return '• '+x.title}).join('\n')});
+    n.onclick=function(){window.focus();n.close()};
+  }catch(e){}
+}
+function checkPopup(){
+  if(!DATA) return;
+  var unseen=ITEMS.filter(function(it){return it._new && !SEEN.has(it.id)});
+  if(!unseen.length) return;
+  showPopup(unseen); browserNotify(unseen);
+}
+function updateNotifBtn(){
+  var b=$('#btnNotif');
+  if(!('Notification' in window)){b.style.display='none';return}
+  var on=Notification.permission==='granted' && lsGet('notifOn',false);
+  b.textContent=on?'🔔 सूचना चालू':'🔕 ब्राउज़र सूचना';
+}
+
+/* ---------------- डेटा लाना ---------------- */
+function load(manual){
+  var url='data.json?t='+Date.now();
+  return fetch(url,{cache:'no-store'}).then(function(r){
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    return r.json();
+  }).then(function(d){
+    DATA=d; LOADERR=null; prepare(); render(); checkPopup();
+    if(manual) toast('✔ ताज़ा डेटा आ गया');
+  }).catch(function(e){
+    LOADERR=String(e.message||e);
+    if(!DATA) render(); else if(manual) toast('⚠ ताज़ा डेटा नहीं आ सका');
+  });
+}
+
+/* ---------------- घटनाएँ ---------------- */
+document.addEventListener('toggle',function(e){
+  var d=e.target; if(!d||!d.matches||!d.matches('details[data-key]')) return;
+  var k=d.getAttribute('data-key'); if(d.open) OPEN.add(k); else OPEN.delete(k); persist();
+},true);
+
+document.addEventListener('click',function(e){
+  var t=e.target, b;
+  if((b=t.closest('[data-save]'))){
+    var id=b.getAttribute('data-save'); if(SAVED.has(id)) SAVED.delete(id); else SAVED.add(id); persist(); render(); return;
+  }
+  if((b=t.closest('[data-more]'))){ MORE[b.getAttribute('data-more')]=true; render(); return; }
+  if((b=t.closest('[data-jump]'))){
+    var k=b.getAttribute('data-jump'); OPEN.add(k);
+    if(k.indexOf('step-')===0){ // ऊपर का रास्ता भी खोलिए
+      PATHS.forEach(function(p){p.steps.forEach(function(s){ if('step-'+s.id===k) OPEN.add('path-'+p.id) })});
+    }
+    persist(); render();
+    var el=document.getElementById(k); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); return;
+  }
+  if((b=t.closest('[data-pop]'))){
+    var a=b.getAttribute('data-pop'); closePopup();
+    if(a==='dash'){ var d=$('#dash'); if(d) d.scrollIntoView({behavior:'smooth'}); }
+    return;
+  }
+  if(t.id==='popup') closePopup();
+});
+document.addEventListener('change',function(e){
+  var t=e.target;
+  if(t.matches('[data-done]')){ var id=t.getAttribute('data-done'); if(t.checked) DONE[id]=true; else delete DONE[id]; persist(); render(); }
+  else if(t.matches('[data-ck]')){ var i=t.getAttribute('data-ck'); if(t.checked) CK[i]=true; else delete CK[i]; persist(); }
+});
+document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !$('#popup').hidden) closePopup(); });
+
+var debounce=null;
+$('#fq').addEventListener('input',function(e){F.q=e.target.value.trim(); clearTimeout(debounce); debounce=setTimeout(render,180)});
+$('#ftype').addEventListener('change',function(e){F.type=e.target.value;render()});
+$('#fsub').addEventListener('change',function(e){F.subject=e.target.value;render()});
+$('#fnew').addEventListener('change',function(e){F.onlyNew=e.target.checked;render()});
+$('#freset').addEventListener('click',function(){
+  F.q='';F.type='';F.subject='';F.onlyNew=false; $('#fq').value=''; $('#ftype').value=''; $('#fsub').value=''; $('#fnew').checked=false; render();
+});
+$('#fall').addEventListener('click',function(){
+  document.querySelectorAll('details[data-key]').forEach(function(d){OPEN.add(d.getAttribute('data-key'))}); persist(); render();
+});
+$('#fnone').addEventListener('click',function(){OPEN.clear(); persist(); render()});
+document.addEventListener('input',function(e){
+  if(e.target.id==='college'){
+    COLLEGE=e.target.value; lsSet('college',COLLEGE);
+    clearTimeout(debounce); debounce=setTimeout(function(){
+      var pos=e.target.selectionStart; render(); var c=$('#college'); if(c){c.focus(); try{c.setSelectionRange(pos,pos)}catch(x){}}
+    },250);
+  }
+});
+$('#btnRefresh').addEventListener('click',function(){load(true)});
+$('#btnTheme').addEventListener('click',function(){
+  var cur=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
+  document.documentElement.setAttribute('data-theme',cur); lsSet('theme',cur);
+});
+$('#btnNotif').addEventListener('click',function(){
+  if(!('Notification' in window)){toast('इस ब्राउज़र में यह सुविधा नहीं है');return}
+  if(Notification.permission==='granted'){
+    var on=!lsGet('notifOn',false); lsSet('notifOn',on); updateNotifBtn();
+    toast(on?'ब्राउज़र सूचना चालू (साइट खुली रहने पर)':'ब्राउज़र सूचना बंद'); return;
+  }
+  Notification.requestPermission().then(function(p){
+    if(p==='granted'){lsSet('notifOn',true);toast('✔ ब्राउज़र सूचना चालू। साइट खुली रहेगी तभी आएगी')}
+    else toast('अनुमति नहीं मिली');
+    updateNotifBtn();
+  });
+});
+
+/* ---------------- शुरुआत ---------------- */
+(function init(){
+  var th=lsGet('theme',null);
+  if(!th){ th=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark'; }
+  document.documentElement.setAttribute('data-theme',th);
+  updateNotifBtn();
+  load(false);
+  setInterval(function(){load(false)},5*60*1000);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) load(false) });
+})();
+})();
+</script>
+</body>
+</html>
