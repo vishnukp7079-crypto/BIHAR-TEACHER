@@ -1,0 +1,65 @@
+name: Update teacher notices
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"   # हर 2 घंटे में। 3 घंटे के लिए "0 */3 * * *", 4 घंटे के लिए "0 */4 * * *"
+  workflow_dispatch:         # Actions टैब से हाथ से भी चला सकते हैं
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data.json"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install packages
+        run: pip install requests beautifulsoup4 lxml
+
+      - name: Check all sites
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scraper.py
+
+      - name: Save data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Update notices"
+          git push
+
+      - name: Prepare site
+        run: |
+          mkdir _site
+          cp index.html data.json _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        
